@@ -1,0 +1,5 @@
+{
+  "name": "PsiAgenda",
+  "description": "A multi-tenant SaaS platform for psychologists to manage patients, schedule appointments, and finances, featuring a public marketplace for patients.",
+  "requestFramePermissions": []
+}
